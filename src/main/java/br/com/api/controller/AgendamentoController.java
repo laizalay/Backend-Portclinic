@@ -3,7 +3,6 @@ package br.com.api.controller;
 import br.com.api.model.Agendamento;
 import br.com.api.service.AgendamentoService;
 import org.springframework.web.bind.annotation.*;
-
 import java.util.List;
 
 @RestController
