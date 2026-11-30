@@ -16,13 +16,12 @@ A solução é composta por uma **API RESTful** construída com **Java e Spring 
 
 ## 👥 2. Integrantes da Equipe
 
-- **Arthur / thurzzinho** (Back-End)
-- **Integrante 2** (Back-End)
-- **Integrante 3** (Front-End)
-- **Integrante 4** (Front-End)
-- **Integrante 5** (Documentação)
-- **Integrante 6** (Documentação)
-
+- **Arthur Andrey / thurzzinho** (Back-End)
+- **Jean Phillip / jean-jpss** (Back-End)
+- **Laiza Maria / laizalay** (Front-End)
+- **João Victor / jvsantino** (Front-End)
+- **Ibson Gomes / ibsongomes** (Documentação)
+- **Gabriel Roberto / GABRIELR480** (Documentação)
 ---
 
 ## 🛠️ 3. Tecnologias e Versões Utilizadas
