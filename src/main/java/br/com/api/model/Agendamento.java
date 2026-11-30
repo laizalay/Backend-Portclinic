@@ -9,11 +9,23 @@ import java.time.LocalDate;
 public class Agendamento {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
+
+    @Column (nullable = false)
     private Long id;
+
+    @Column (nullable = false)
     private Long profissionalId;
+
+    @Column (nullable = false)
     private Long pacienteId;
+
+    @Column (nullable = false)
     private LocalDate data;
+
+    @Column (nullable = false)
     private String horario;
+
+    @Column (nullable = false)
     private String status;
 
     public Agendamento() {
