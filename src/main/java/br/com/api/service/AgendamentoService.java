@@ -37,8 +37,8 @@ public class AgendamentoService {
         }
 
         // 2- valida se o paciente existe
-        if (!pacienteRepository.existsById(agendamento.getPacienteid())) {
-            throw new RuntimeException("Paciente não encontrado com o ID: " + agendamento.getPacienteid());
+        if (!pacienteRepository.existsById(agendamento.getPacienteId())) {
+            throw new RuntimeException("Paciente não encontrado com o ID: " + agendamento.getPacienteId());
         }
 
         // 3- aqui é pra não dar conflito de horário

@@ -9,9 +9,9 @@ import java.time.LocalDate;
 public class Agendamento {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private long id;
+    private Long id;
     private Long profissionalId;
-    private Long pacienteid;
+    private Long pacienteId;
     private LocalDate data;
     private String horario;
     private String status;
@@ -19,20 +19,20 @@ public class Agendamento {
     public Agendamento() {
     }
 
-    public Agendamento(long id, Long profissionalId, Long pacienteid, LocalDate data, String horario, String status) {
+    public Agendamento(Long id, Long profissionalId, Long pacienteid, LocalDate data, String horario, String status) {
         this.id = id;
         this.profissionalId = profissionalId;
-        this.pacienteid = pacienteid;
+        this.pacienteId = pacienteid;
         this.data = data;
         this.horario = horario;
         this.status = status;
     }
 
-    public long getId() {
+    public Long getId() {
         return id;
     }
 
-    public void setId(long id) {
+    public void setId(Long id) {
         this.id = id;
     }
 
@@ -44,12 +44,12 @@ public class Agendamento {
         this.profissionalId = profissionalId;
     }
 
-    public Long getPacienteid() {
-        return pacienteid;
+    public Long getPacienteId() {
+        return pacienteId;
     }
 
-    public void setPacienteid(Long pacienteid) {
-        this.pacienteid = pacienteid;
+    public void setPacienteId(Long pacienteId) {
+        this.pacienteId = pacienteId;
     }
 
     public LocalDate getData() {
