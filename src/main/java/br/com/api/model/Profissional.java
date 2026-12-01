@@ -1,5 +1,6 @@
 package br.com.api.model;
 
+import com.fasterxml.jackson.annotation.JsonProperty;
 import jakarta.persistence.*;
 
 @Entity
@@ -11,10 +12,13 @@ public class Profissional {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
     private String nome;
+    @JsonProperty("registro") // no JSON este campo se chama "registro", como no front
     @Column (unique = true, nullable = false)
     private String crm;
     private String especialidade;
     private String telefone;
+    private String email;
+    private boolean ativo = true; // todo profissional novo começa ativo
 
     public Profissional() {
 
@@ -67,6 +71,22 @@ public class Profissional {
 
     public void setTelefone(String telefone) {
         this.telefone = telefone;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
+
+    public boolean isAtivo() {
+        return ativo;
+    }
+
+    public void setAtivo(boolean ativo) {
+        this.ativo = ativo;
     }
 
 }

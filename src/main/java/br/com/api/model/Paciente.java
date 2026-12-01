@@ -19,6 +19,7 @@ public class Paciente {
     private String telefone;
     private String email;
     private LocalDate dataNascimento;
+    private String endereco;
 
     public Paciente() {
     }
@@ -78,5 +79,13 @@ public class Paciente {
 
     public void setDataNascimento(LocalDate dataNascimento) {
         this.dataNascimento = dataNascimento;
+    }
+
+    public String getEndereco() {
+        return endereco;
+    }
+
+    public void setEndereco(String endereco) {
+        this.endereco = endereco;
     }
 }
