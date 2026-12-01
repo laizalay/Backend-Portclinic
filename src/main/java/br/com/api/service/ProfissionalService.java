@@ -37,6 +37,8 @@ public class ProfissionalService {
         medicoAtualizado.setNome(profissional.getNome());
         medicoAtualizado.setEspecialidade(profissional.getEspecialidade());
         medicoAtualizado.setTelefone(profissional.getTelefone());
+        medicoAtualizado.setEmail(profissional.getEmail());
+        medicoAtualizado.setAtivo(profissional.isAtivo());
 
         return profissionalRepository.save(medicoAtualizado);
 

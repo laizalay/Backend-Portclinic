@@ -47,6 +47,7 @@ public class PacienteService {
         pacienteExistente.setTelefone(paciente.getTelefone());
         pacienteExistente.setEmail(paciente.getEmail());
         pacienteExistente.setDataNascimento(paciente.getDataNascimento());
+        pacienteExistente.setEndereco(paciente.getEndereco());
 
         // agora, isso vai salvar os dados atualizados no banco
         return pacienteRepository.save(pacienteExistente);
